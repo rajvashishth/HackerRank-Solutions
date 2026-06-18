@@ -1,2 +1,12 @@
-# HackerRank-Solutions
-Solutions to HackerRank challenges, showcasing problem-solving skills and Python proficiency.
+# HackerRank Solutions 💻
+
+A collection of my HackerRank challenge solutions.
+
+## Topics
+- Python
+- Algorithms
+- Data Structures
+- Problem Solving
+
+## Purpose
+Improve coding skills, logical thinking, and interview preparation.
